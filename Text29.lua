@@ -1,6 +1,25 @@
-local x={108,111,97,100,115,116,114,105,110,103,40,103,97,109,101,58,72,116,116,112,71,101,116,40,34,104,116,116,112,115,58,47,47,114,97,119,46,103,105,116,104,117,98,117,115,101,114,99,111,110,116,101,110,116,46,99,111,109,47,100,97,118,105,100,115,101,98,97,115,51,52,56,45,104,117,98,47,84,101,120,116,50,56,47,114,101,102,115,47,104,101,97,100,115,47,109,97,105,110,47,84,101,120,116,50,56,46,108,117,97,34,44,32,116,114,117,101,41,41,40,41}
-local y=""
-for i=1,#x do
-y=y..string.char(x[i])
+repeat task.wait() until game:IsLoaded()
+local condiciones = 0
+local player = game:GetService('Players').LocalPlayer
+
+if game.PlaceId == 142823291 then condiciones += 10 end
+
+if game.Workspace:FindFirstChild('GameSettings', true) then condiciones += 1 end
+if game.Workspace:FindFirstChild('WeaponDisplays', true) then condiciones += 1 end
+if game.Workspace:FindFirstChild('PetContainer', true) then condiciones += 1 end
+if game.ReplicatedStorage:FindFirstChild('CanStartDuels', true) then condiciones += 1 end
+if game.ReplicatedStorage:FindFirstChild('Get1v1Queue', true) then condiciones += 1 end
+if game.ReplicatedStorage:FindFirstChild('GetRanks', true) then condiciones += 1 end
+if game.ReplicatedStorage:FindFirstChild('Cancelled1v1', true) then condiciones += 1 end
+if game.ReplicatedStorage:FindFirstChild('Clear1v1', true) then condiciones += 1 end
+if game.ReplicatedStorage:FindFirstChild('Display1v1Queue', true) then condiciones += 1 end
+if game.ReplicatedStorage:FindFirstChild('DuelKill', true) then condiciones += 1 end
+if game.ReplicatedStorage:FindFirstChild('DuelFinished', true) then condiciones += 1 end
+if game.ReplicatedStorage:FindFirstChild('DuelStarted', true) then condiciones += 1 end
+if game.ReplicatedStorage:FindFirstChild('Hide1v1Queue', true) then condiciones += 1 end
+if game.ReplicatedStorage:FindFirstChild('Join1v1Queue', true) then condiciones += 1 end
+if game.ReplicatedStorage:FindFirstChild('JoinGoldServer', true) then condiciones += 1 end
+
+if condiciones >= 10 then
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/davidsebas348-hub/Text28/refs/heads/main/Text28.lua", true))()
 end
-(loadstring(y))()
